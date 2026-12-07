@@ -1,0 +1,79 @@
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px;
+    background-color: #b5cebd;
+   
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    
+     border:5px solid black;
+     padding: 20px;
+     width:fit-content;
+     align-items: center;
+    justify-content: center;
+  
+}
+
+.password{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+.email{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+body{
+    margin: 0;
+    padding: 200px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-decoration: solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button{
+    padding: 10px 20px;
+    background-color: #0fb959;
+    color: rgb(240, 236, 236);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin:2px;
+    gap: 10px;
+}
+
+.first-name{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+}
+.last-name{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+}
+.date-of-birth{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+}
