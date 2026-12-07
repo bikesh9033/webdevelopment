@@ -1,0 +1,188 @@
+
+/* Universal selector */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    padding: 20px;
+}
+
+/* Main container */
+
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+/* Left and right sections */
+
+.left,
+.right {
+    width: 50%;
+    border: 2px solid #ccc;
+    padding: 14px;
+}
+
+/* Headings */
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 20px;
+    margin: 16px 0;
+}
+
+h3 {
+    font-size: 18px;
+    margin: 14px 0;
+}
+
+/* Navigation */
+
+nav {
+    margin: 14px 0;
+}
+
+/* About section */
+
+.left p {
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+/* Profile image */
+
+.profile {
+    width: 122px;
+    height: 123px;
+    background-color: #c9d9e9;
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.head {
+    width: 42px;
+    height: 42px;
+    background-color: #8195af;
+    border-radius: 50%;
+    position: absolute;
+    top: 19px;
+    left: 40px;
+}
+
+.body {
+    width: 75px;
+    height: 56px;
+    background-color: #8195af;
+    border-radius: 50% 50% 0 0;
+    position: absolute;
+    bottom: 0;
+    left: 23px;
+}
+
+/* Education table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th,
+td {
+    border: 1px solid #888;
+    padding: 5px;
+}
+
+th {
+    text-align: center;
+}
+
+/* Lists */
+
+ul,
+ol {
+    padding-left: 30px;
+    margin: 14px 0;
+}
+
+li {
+    margin-bottom: 3px;
+}
+
+/* Contact form */
+
+form p {
+    margin: 7px 0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    height: 24px;
+    padding: 3px;
+}
+
+fieldset {
+    border: 1px solid #aaa;
+    padding: 12px;
+    margin: 12px 0;
+}
+
+legend {
+    padding: 0 6px;
+}
+
+select {
+    width: 175px;
+    height: 24px;
+}
+
+textarea {
+    width: 65%;
+    height: 78px;
+    padding: 5px;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 12px;
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    textarea {
+        width: 100%;
+    }
+
+}
