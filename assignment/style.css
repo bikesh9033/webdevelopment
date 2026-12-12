@@ -1,0 +1,188 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9e9e9;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    display: flex;
+    width: 98%;
+    min-height: 95vh;
+    margin: 20px auto;
+    background-color: white;
+}
+
+/* LEFT SECTION */
+
+.left-section {
+    width: 46%;
+    padding: 60px;
+    background-color: white;
+}
+
+.logo {
+    color: #4054ff;
+    font-size: 23px;
+    margin-bottom: 80px;
+}
+
+.login-content h1 {
+    color: #4054ff;
+    font-size: 27px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.login-content p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+form > label {
+    color: #9747ff;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.input-box {
+    border: 1px solid #ccc;
+    padding: 10px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input-box input {
+    border: none;
+    outline: none;
+    font-size: 14px;
+    padding: 5px 0;
+}
+
+.input-box input::placeholder {
+    color: #4054ff;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0 50px;
+    font-size: 13px;
+}
+
+.options a {
+    text-decoration: none;
+    color: #666;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.buttons button {
+    padding: 12px 35px;
+    background-color: #4054ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.buttons button:last-child {
+    background-color: white;
+    color: #4054ff;
+    border: 1px solid #4054ff;
+}
+
+.social {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+    font-size: 13px;
+}
+
+.social a {
+    text-decoration: none;
+    color: #4054ff;
+    font-weight: bold;
+}
+
+
+/* RIGHT SECTION */
+
+.right-section {
+    width: 54%;
+    background-color: #f5f5f5;
+    padding: 60px 80px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 17px;
+    padding-bottom: 8px;
+}
+
+nav .active {
+    border-bottom: 2px solid #4054ff;
+}
+
+.illustration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+}
+
+.illustration img {
+    width: 85%;
+    max-width: 400px;
+    height: auto;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+        width: 100%;
+        margin: 0;
+    }
+
+    .left-section,
+    .right-section {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .logo {
+        margin-bottom: 40px;
+    }
+
+    nav {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .social {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
